@@ -8,7 +8,7 @@ GitHub words such as pull request, code owner and ruleset are explained in the [
 
 - The members held their founding meeting on 2026-11-24.
 - The projects have three maintainers ([Maintainers](#maintainers)).
-  The organization's owner is one of them, with the same say as the others.
+- The organization has two owners, @alevromitis and @twsfnwffa; the approval rules below don't apply to them ([The organization's owners](#the-organizations-owners)).
 - **Everyday changes** need one approval from a maintainer who didn't write them, and stay open for two days first so that others can see them ([Everyday changes](#everyday-changes)).
 - **Foundational changes**, such as roadmap decisions, this page and who the maintainers are, stay open for seven days and need a majority of the maintainers; two members together can send one to a vote of the members ([Foundational changes](#foundational-changes)).
 - **A maintainer's objection** stops a change until it is settled: first by talking, then by a vote of the maintainers, then by a vote of the members ([Settling a disagreement](#settling-a-disagreement)).
@@ -35,6 +35,7 @@ This section records what the meeting decided.
   One maintainer's approval lets a pull request merge.
   Since 2026-11-26, only a maintainer other than the pull request's author can give that approval.
   Changes also wait a set time before merging, and foundational changes need a majority of the maintainers ([How changes are approved](#how-changes-are-approved)).
+  Since 2026-12-23, these approval rules don't apply to the organization's owners ([The organization's owners](#the-organizations-owners)).
   Each repository's `.github/CODEOWNERS` file names the maintainers as owners of every file, so GitHub needs a maintainer's approval before a pull request can merge.
   Members still review each other's changes and the maintainers' own.
 - **Members' access.**
@@ -42,7 +43,8 @@ This section records what the meeting decided.
   They put their changes in their own forks and suggest them from there.
   Only maintainers push to the organization's repositories, merge, and label, assign or close other people's issues.
 - **Owners.**
-  The organization keeps one owner, @alevromitis, for now ([Continuity](#continuity)).
+  The meeting kept one owner, @alevromitis, for the time being.
+  The organization now has two ([The organization's owners](#the-organizations-owners)).
 - **The projects' foundations.**
   The meeting confirmed:
   - the move from an Android phone to a user-serviceable, portable cyber-deck with LoRa and Wi-Fi, pocket-sized if possible, for both projects;
@@ -61,7 +63,7 @@ The maintainers of every project in the organization, with the GitHub accounts t
 
 | Maintainer | Since | How |
 |---|---|---|
-| [@alevromitis](https://github.com/alevromitis) | 2026-11-24 | Chosen by the members at the founding meeting; also the organization's owner |
+| [@alevromitis](https://github.com/alevromitis) | 2026-11-24 | Chosen by the members at the founding meeting; also an owner of the organization |
 | [@evansyrsiris](https://github.com/evansyrsiris) | 2026-11-26 | Appointed by @alevromitis, as the founding meeting foresaw |
 | [@Leandros64](https://github.com/Leandros64) | 2026-11-26 | Appointed by @alevromitis, as the founding meeting foresaw |
 
@@ -71,23 +73,26 @@ Anyone in the organization can propose a person in an issue in this repository, 
 The pull request that makes the change also updates every `.github/CODEOWNERS` file.
 How the maintainers do their everyday work is in the [maintainer guide](MAINTAINING.md).
 
-### What the owner covers for now
+<!-- Keeps links to this section's earlier title working. -->
+<a id="what-the-owner-covers-for-now"></a>
+
+### What the owners cover for now
 
 The other maintainers have write access to the project repositories, through the `foxieos` and `alopex-hardware` teams ([Access](#access)).
 There they approve and merge pull requests and look after issues.
-Some maintainer tasks need more access on GitHub than that, so for now the organization's owner does them alone:
+Some maintainer tasks need more access on GitHub than that, so for now the organization's owners do them:
 
 - **Security and code-of-conduct reports.**
-  Both arrive through GitHub's private reporting form, and only the organization's owner sees what is sent there.
+  Both arrive through GitHub's private reporting form, and only the organization's two owners see what is sent there.
 - **This `.github` repository.**
-  No team gives the maintainers write access here, so GitHub counts only the organization's owner's approval.
-  The other maintainers approve the owner's own pull requests here by writing "Approved" in a review or a comment.
-  The owner then merges with the override ([The organization's owner](#the-organizations-owner)), and the approvals stay on the pull request as the record.
+  No team gives the maintainers write access here, so GitHub counts only the approval of @alevromitis, the one maintainer who is also an owner.
+  The other maintainers approve pull requests here by writing "Approved" in a review or a comment.
+  An owner then merges with the override ([The organization's owners](#the-organizations-owners)), and the approvals stay on the pull request as the record.
   A maintainer's objection here is a review that asks for changes, as anywhere else, and stops the merge in the same way, even though GitHub doesn't enforce it.
 - **Tags and releases, overriding the rules on `main`, and repository secrets.**
-  These need GitHub's admin role, which only the organization's owner has.
+  These need GitHub's admin role, which only the organization's owners have.
 
-This stays so until the maintainers decide how to share these tasks, for example with a team for the maintainers or another owner ([Continuity](#continuity)).
+This stays so until the maintainers decide how to share these tasks, for example with a team for the maintainers or more owners ([Continuity](#continuity)).
 
 ## Roles
 
@@ -98,8 +103,8 @@ This stays so until the maintainers decide how to share these tasks, for example
   - handle security and code-of-conduct reports;
   - are the only people who handle release keys and publish releases.
 
-  For now the organization's owner does some of these alone ([What the owner covers for now](#what-the-owner-covers-for-now)).
-- **The organization's owner** is one of the maintainers, with the same say as the others ([The organization's owner](#the-organizations-owner)).
+  For now only the organization's owners can do some of these ([What the owners cover for now](#what-the-owners-cover-for-now)).
+- **The organization's owners** control its settings, teams, tags and secrets, and the approval rules don't apply to them ([The organization's owners](#the-organizations-owners)).
 - **Members** belong to the `alopex` team, which covers every project in the organization.
   They open pull requests, review each other's changes, take part in the discussion of every decision and vote when a question reaches them.
   How they do this is in the [member guide](MEMBERS.md).
@@ -114,7 +119,8 @@ This stays so until the maintainers decide how to share these tasks, for example
 ## How changes are approved
 
 Every change reaches `main` through a pull request, as each repository's `CONTRIBUTING.md` describes.
-The same rules apply whoever wrote the change: a contributor, a member, a maintainer or the organization's owner.
+The same rules apply whoever wrote the change: a contributor, a member or a maintainer.
+**The organization's owners are exempt:** an owner may merge a pull request, their own included, without the approvals and the waiting times below ([The organization's owners](#the-organizations-owners)).
 "The author" means everyone who wrote commits in the pull request.
 
 ### Everyday changes
@@ -210,21 +216,26 @@ Anyone taking part can ask once, in the pull request or issue, for seven more da
 - **Changes** follow [How changes are approved](#how-changes-are-approved) and the repository's `CONTRIBUTING.md`.
   Someone other than the author reviews every change, and some areas need a review by a person rather than by a coding agent.
   Only a maintainer approves a pull request, and never their own.
+  The organization's owners may merge without this review ([The organization's owners](#the-organizations-owners)).
 - **Discord** doesn't decide anything by itself.
   An argument or an agreement counts once someone writes it in the issue or pull request it concerns.
 - **Disagreements** are argued in the issue or pull request, with sources, and settled as [Settling a disagreement](#settling-a-disagreement) describes.
 
-## The organization's owner
+<!-- Keeps links to this section's earlier title working. -->
+<a id="the-organizations-owner"></a>
 
-- **The owner is one of the maintainers**, with one vote and the same say as the others.
-- **The owner's admin powers carry out decisions; they don't take them.**
-  The owner manages teams, settings, tags and secrets as the maintainers decide.
-- **The owner overrides the rules on `main` only:**
-  - to merge a pull request in this `.github` repository that the other maintainers approved in writing ([What the owner covers for now](#what-the-owner-covers-for-now));
-  - in an emergency: `main` is broken, or a security problem can't wait.
-    The owner says so in the pull request, or in an issue within a day, and the other maintainers can then object as for any change.
-- **Never to merge their own change** without another maintainer's approval.
-- Every override is recorded in the ruleset's history.
+## The organization's owners
+
+- **The organization has two owners:** [@alevromitis](https://github.com/alevromitis) and [@twsfnwffa](https://github.com/twsfnwffa).
+  @alevromitis is also a maintainer.
+- **The approval rules don't apply to the owners,** since 2026-12-23.
+  An owner may merge a pull request, their own included, without another maintainer's approval, without a majority of the maintainers and without the waiting times.
+  This covers everyday and foundational changes alike.
+  GitHub allows it through the override on `main`, and the ruleset's history records every override.
+- **The other rules still hold for them.**
+  Their changes arrive through a pull request with signed-off commits, and an objection or a disagreement is settled as this page describes.
+- **In a vote of the maintainers,** an owner who is a maintainer has one vote, like the others.
+- **The owners manage** teams, settings, tags and secrets as the maintainers decide.
 
 ## Access
 
@@ -238,7 +249,7 @@ Anyone taking part can ask once, in the pull request or issue, for seven more da
   The `foxieos` and `alopex-hardware` teams each have write access to their own repository (`alopex-hardware` to `alopex`), and are kept for roles in that project.
   They hold only the maintainers until the roles are decided and assigned.
 - **This `.github` repository** has no team.
-  Its files apply to every repository, so only the maintainers change them, through pull requests ([What the owner covers for now](#what-the-owner-covers-for-now)).
+  Its files apply to every repository, so only the maintainers and the organization's owners change them, through pull requests ([What the owners cover for now](#what-the-owners-cover-for-now)).
 - **Protected `main`.**
   A ruleset protects each repository's `main` branch.
   Each repository's `CONTRIBUTING.md` lists its rules.
@@ -247,14 +258,13 @@ Anyone taking part can ask once, in the pull request or issue, for seven more da
   The code of conduct applies to FoxieOS discussion there, and reports go to the maintainers.
   Who moderates the server under the code of conduct isn't settled yet.
   The server's owner lets GitHub post to chosen channels (the Manage Webhooks permission).
-  The organization's owner sets up those GitHub connections and keeps their secret addresses out of the repositories, because anyone who has one can post to its channel.
+  An owner of the organization sets up those GitHub connections and keeps their secret addresses out of the repositories, because anyone who has one can post to its channel.
 
 ## Continuity
 
-So that the project doesn't depend on one person, more owners will be added.
+So that the project doesn't depend on one person, the organization has more than one owner.
 
-- The organization has one owner for now.
-- The founding meeting kept it that way for now.
+- It has two owners ([The organization's owners](#the-organizations-owners)); the founding meeting had kept one for the time being.
 - A further owner is added when a member is ready, as a [foundational change](#foundational-changes).
   That member:
   - has contributed to and reviewed the projects;

@@ -15,7 +15,7 @@ Words about the cyber-deck's hardware are in [Alopex's glossary](https://github.
 - **Maintainer:** a person who decides for a project and approves changes to it.
   Only maintainers approve pull requests, never their own ([governance](GOVERNANCE.md#how-changes-are-approved)); the [maintainer guide](MAINTAINING.md) says how they do their everyday work.
 - **Owner:** an account that controls the whole GitHub organization: its settings, teams, tags and secrets.
-  The organization's owner is also a maintainer, with the same say as the others ([governance](GOVERNANCE.md#the-organizations-owner)).
+  The organization has two owners, and the approval rules don't apply to them ([governance](GOVERNANCE.md#the-organizations-owners)).
 - **Member:** someone in the organization's `alopex` team.
   Members suggest changes, review each other's work and take part in every decision ([member guide](MEMBERS.md)).
 - **Contributor:** anyone else who suggests a change or reports a problem.
@@ -76,9 +76,9 @@ Words about the cyber-deck's hardware are in [Alopex's glossary](https://github.
 ## Deciding
 
 - **Everyday change:** any change that isn't foundational.
-  It needs one maintainer's approval and stays open for two days before it merges.
+  It needs one maintainer's approval and stays open for two days before it merges, unless an owner of the organization merges it.
 - **Foundational change:** a change that shapes the projects or the organization, such as a roadmap decision, the governance page or who the maintainers are.
-  It stays open for seven days and needs a majority of the maintainers ([governance](GOVERNANCE.md#foundational-changes)).
+  It stays open for seven days and needs a majority of the maintainers, unless an owner of the organization merges it ([governance](GOVERNANCE.md#foundational-changes)).
 - **Objection:** a review that asks for changes and still stands after the author has answered.
   A maintainer's objection stops the pull request from merging until the disagreement is settled.
 - **Majority of the votes given:** more "for" than "against" among the people who voted; people who didn't vote aren't counted.
@@ -106,7 +106,7 @@ Words about the cyber-deck's hardware are in [Alopex's glossary](https://github.
 
 ## Security and licences
 
-- **Private vulnerability reporting:** a GitHub form, under a repository's Security tab, for reporting a security problem so that only the organization's owner sees it.
+- **Private vulnerability reporting:** a GitHub form, under a repository's Security tab, for reporting a security problem so that only the organization's owners see it.
 - **Release keys:** the secret files that prove an update really comes from FoxieOS.
   Only the maintainers handle them.
 - **Licence:** the terms under which others may use the files.

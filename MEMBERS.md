@@ -50,7 +50,7 @@ In brief:
 3. Commit with a sign-off (`git commit -s`).
 4. Open a pull request, and say what you changed, why, and what you checked.
 5. Answer the review comments, until a maintainer approves and merges it.
-   Pull requests stay open for at least two days before they merge, so that others can read them.
+   Pull requests stay open for at least two days before they merge, so that others can read them; the organization's owners may merge sooner.
 
 If you use an AI coding agent, you are responsible for its work as for your own, and you sign off its commits with your own name.
 
