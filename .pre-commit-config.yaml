@@ -1,5 +1,6 @@
 # Checks that run on every commit.
-# Set up once per clone with `pre-commit install`; see CONTRIBUTING.md.
+# Set up once per clone with `pre-commit install`; see CONTRIBUTING.md in
+# the foxieos or alopex repository.
 # That installs both hook types listed here.
 default_install_hook_types: [pre-commit, commit-msg]
 
