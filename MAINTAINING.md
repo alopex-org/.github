@@ -13,10 +13,11 @@ Members have their own [member guide](MEMBERS.md).
 - Only maintainers approve pull requests, and never their own; ask another maintainer to approve yours.
 - A person, not a coding agent, reads every change to the roadmap, the design and the other sensitive areas each `CONTRIBUTING.md` lists.
 - Everyday pull requests stay open for two days before they merge; foundational ones, such as roadmap decisions, for seven days and with a majority of the maintainers.
+- These approval rules don't apply to the organization's two owners ([GOVERNANCE.md](GOVERNANCE.md#the-organizations-owners)).
 - Pull requests merge by rebasing, once the DCO check passes and every comment thread is resolved.
 - When the maintainers disagree, they talk it through, then vote, and the members vote if the maintainers can't decide.
 - A decision counts once it is written in its issue and in the roadmap, not when it is agreed on Discord.
-- Some tasks need more access than you have, so the organization's owner does them for now ([What only the owner can do](#what-only-the-owner-can-do-for-now)).
+- Some tasks need more access than you have, so the organization's owners do them for now ([What only the owners can do](#what-only-the-owners-can-do-for-now)).
 
 ## Your access
 
@@ -31,17 +32,20 @@ With it you can:
 
 Keep two-factor authentication turned on for your GitHub account; the organization requires it.
 
-### What only the owner can do, for now
+<!-- Keeps links to this section's earlier title working. -->
+<a id="what-only-the-owner-can-do-for-now"></a>
 
-These need more access on GitHub than the project teams give, so the organization's owner does them alone until the maintainers decide how to share them ([GOVERNANCE.md](GOVERNANCE.md#what-the-owner-covers-for-now)):
+### What only the owners can do, for now
+
+These need more access on GitHub than the project teams give, so the organization's owners do them until the maintainers decide how to share them ([GOVERNANCE.md](GOVERNANCE.md#what-the-owners-cover-for-now)):
 
 - reading security and code-of-conduct reports sent through GitHub's private reporting form;
-- approving pull requests to this `.github` repository;
+- merging pull requests to this `.github` repository;
 - creating tags and releases, overriding the rules on `main`, and managing repository secrets, teams and organization settings.
 
-The owner uses these powers to carry out what the maintainers decide, and overrides the rules on `main` only in the cases [GOVERNANCE.md](GOVERNANCE.md#the-organizations-owner) lists.
+The owners may override the rules on `main` to merge a pull request, because the approval rules don't apply to them ([GOVERNANCE.md](GOVERNANCE.md#the-organizations-owners)).
 
-If a task needs one of these, ask the owner in the issue or pull request.
+If a task needs one of these, ask an owner in the issue or pull request.
 
 ## Before your first review
 
@@ -88,8 +92,8 @@ Then choose:
 
 Only maintainers approve pull requests, so members' reviews don't count toward merging; answer their comments before merging, as `CONTRIBUTING.md` asks.
 
-**Your own pull requests** need another maintainer's approval; never approve or merge your own without one.
-In this `.github` repository GitHub counts only the owner's approval for now, so the other maintainers approve the owner's own pull requests here by writing "Approved" in a review or a comment ([What only the owner can do](#what-only-the-owner-can-do-for-now)).
+**Your own pull requests** need another maintainer's approval; never approve or merge your own without one, unless you own the organization ([GOVERNANCE.md](GOVERNANCE.md#the-organizations-owners)).
+In this `.github` repository GitHub counts only the approval of @alevromitis, the one maintainer who is also an owner, so the other maintainers approve pull requests here by writing "Approved" in a review or a comment ([What only the owners can do](#what-only-the-owners-can-do-for-now)).
 
 **Never dismiss another maintainer's review** that asks for changes, although GitHub lets you.
 Only the maintainer who wrote it withdraws it, unless [Disagreements](#disagreements) has settled the question; then link the result when you dismiss it.
@@ -116,6 +120,7 @@ A pull request can merge when:
 - the DCO check has passed;
 - every review comment thread is resolved.
 
+The first two points don't apply to the organization's owners ([GOVERNANCE.md](GOVERNANCE.md#the-organizations-owners)).
 A fix to a typo, a broken link or a failing check, or to a security problem that can't wait, may merge without the wait; say why in the pull request.
 If a maintainer objects to a change that merged early, reverse it in a new pull request, and let the change come back as an ordinary one.
 
@@ -152,6 +157,7 @@ A roadmap decision is a foundational change ([GOVERNANCE.md](GOVERNANCE.md#found
    If two members who aren't maintainers object in the issue, with reasons, the members vote instead.
    If the maintainers disagree, follow [Disagreements](#disagreements).
    Write each vote in the issue or pull request, so the record stays with the decision.
+   An owner of the organization may merge it without the wait and the majority.
 4. Merging the pull request closes the decision's issue.
 
 ## Adding or removing a maintainer
@@ -161,19 +167,19 @@ Once the change is decided:
 
 1. Open a pull request here that updates the table in [GOVERNANCE.md](GOVERNANCE.md#maintainers) and this repository's `.github/CODEOWNERS`.
 2. Open a matching pull request in `foxieos` and in `alopex` that updates their `.github/CODEOWNERS`, and link all three.
-3. The organization's owner adds the person to, or removes them from, the `foxieos` and `alopex-hardware` teams.
+3. An owner of the organization adds the person to, or removes them from, the `foxieos` and `alopex-hardware` teams.
    A new maintainer must be a member of the organization with two-factor authentication turned on.
 
 ## Releases and keys
 
 Nothing has been released yet.
-Only the maintainers handle release keys, on the signing computer, and only the organization's owner can create the tag that publishes a release.
+Only the maintainers handle release keys, on the signing computer, and only the organization's owners can create the tag that publishes a release.
 The steps are in each project's release docs, such as [foxieos's RELEASING.md](https://github.com/alopex-org/foxieos/blob/main/docs/RELEASING.md).
 Never put a release key, or anything copied from one, in a repository, an issue or a chat.
 
 ## Not settled yet
 
-- How the tasks in [What only the owner can do](#what-only-the-owner-can-do-for-now) are shared among the maintainers, for example through a team for the maintainers or another owner.
+- How the tasks in [What only the owners can do](#what-only-the-owners-can-do-for-now) are shared among the maintainers, for example through a team for the maintainers or more owners.
 - Who moderates the Alopex Discord under the code of conduct.
 - A contact address for security reports (FoxieOS roadmap decision D8, the security contact).
 
