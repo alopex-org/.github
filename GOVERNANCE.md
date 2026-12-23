@@ -47,7 +47,7 @@ This section records what the meeting decided.
   The organization now has two ([The organization's owners](#the-organizations-owners)).
 - **The projects' foundations.**
   The meeting confirmed:
-  - the move from an Android phone to a user-serviceable, portable cyber-deck with LoRa and Wi-Fi, pocket-sized if possible, for both projects;
+  - the move from an Android phone to a user-serviceable, portable cyber-deck with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible, for both projects;
   - that the cyber-deck runs a Linux distribution, for now; which one is FoxieOS's open decision D10;
   - that Alopex, the hardware project, builds a prototype first, then a product (Alopex decision D5);
   - hosting on GitHub, Alopex as a project separate from FoxieOS, and the built-in LoRa radio;
