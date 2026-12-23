@@ -1,6 +1,6 @@
 # FoxieOS and Alopex
 
-The Alopex student organization is working toward a cyber-deck: a user-serviceable, portable computer with LoRa and Wi-Fi, pocket-sized if possible.
+The Alopex student organization is working toward a cyber-deck: a user-serviceable, portable computer with LoRa, Wi-Fi and hardware kill switches, pocket-sized if possible.
 Alopex, the hardware project, works on the device; FoxieOS, the operating-system project, on its software, built on a Linux distribution for now.
 Its main board, its other parts and which distribution it runs are undecided.
 
